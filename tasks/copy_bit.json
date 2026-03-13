@@ -1,0 +1,11 @@
+{
+    "name": "copy_bit",
+    "input_cases": [
+        {"input_bit": 0},
+        {"input_bit": 1}
+    ],
+    "expected_outputs": {
+        "0": 0,
+        "1": 1
+    }
+}
